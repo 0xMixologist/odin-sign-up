@@ -1,0 +1,20 @@
+* {
+  padding: 0px;
+  margin: 0px;
+}
+
+body {
+  display: flex;
+}
+
+.sidebar {
+  background-image: url("/assets/halie-west-25xggax4bSA-unsplash.jpg");
+  background-size: 100vh;
+  flex-grow: 1;
+}
+
+.form-content {
+  flex-grow: 2;
+}
+
+
